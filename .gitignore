@@ -1,0 +1,22 @@
+# --- Go (Backend) ---
+backend/data-sampling-tool
+backend/data-sampling-tool.exe
+backend/data-sampling-tool.db
+backend/config.json
+
+# --- Node (Frontend) ---
+frontend/node_modules/
+frontend/dist/
+frontend/dist.zip
+
+# --- IDE ---
+.vscode/
+.trae/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Environment ---
+.env
+.env.local
