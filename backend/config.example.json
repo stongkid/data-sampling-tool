@@ -1,0 +1,21 @@
+{
+  "server_port": "8081",
+  "proxy_enabled": false,
+  "http_proxy": "",
+  "https_proxy": "",
+  "code_table_field_mappings": [
+    {
+      "code": "code",
+      "name": "name",
+      "level": "level"
+    },
+    {
+      "code": "key",
+      "name": "value"
+    },
+    {
+      "code": "id",
+      "name": "label"
+    }
+  ]
+}

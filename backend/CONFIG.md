@@ -10,8 +10,8 @@
 {
   "server_port": "8081",
   "proxy_enabled": true,
-  "http_proxy": "http://172.16.204.72:3128",
-  "https_proxy": "http://172.16.204.72:3128"
+  "http_proxy": "http://172.16.100.100:3128",
+  "https_proxy": "http://172.16.100.100:3128"
 }
 ```
 
@@ -21,8 +21,8 @@
 |--------|------|------|--------|------|
 | `server_port` | string | 后端服务监听端口 | `8081` | `"8081"` |
 | `proxy_enabled` | bool | 是否启用代理 | `false` | `true` 或 `false` |
-| `http_proxy` | string | HTTP请求使用的代理地址 | 空 | `"http://172.16.204.72:3128"` |
-| `https_proxy` | string | HTTPS请求使用的代理地址 | 空 | `"http://172.16.204.72:3128"` |
+| `http_proxy` | string | HTTP请求使用的代理地址 | 空 | `"http://172.16.100.100:3128"` |
+| `https_proxy` | string | HTTPS请求使用的代理地址 | 空 | `"http://172.16.100.100:3128"` |
 
 ## 代理配置
 
@@ -34,10 +34,9 @@
 {
   "server_port": "8081",
   "proxy_enabled": true,
-  "http_proxy": "http://172.16.204.72:3128",
-  "https_proxy": "http://172.16.204.72:3128"
+  "http_proxy": "http://172.16.100.100:3128",
+  "https_proxy": "http://172.16.100.100:3128"
 }
-```
 
 ### 代理认证
 
@@ -47,8 +46,8 @@
 {
   "server_port": "8081",
   "proxy_enabled": true,
-  "http_proxy": "http://username:password@172.16.204.72:3128",
-  "https_proxy": "http://username:password@172.16.204.72:3128"
+  "http_proxy": "http://username:password@172.16.100.100:3128",
+  "https_proxy": "http://username:password@172.16.100.100:3128"
 }
 ```
 
@@ -85,14 +84,14 @@
 # Linux/Mac
 export SERVER_PORT=8081
 export PROXY_ENABLED=true
-export HTTP_PROXY=http://172.16.204.72:3128
-export HTTPS_PROXY=http://172.16.204.72:3128
+export HTTP_PROXY=http://172.16.100.100:3128
+export HTTPS_PROXY=http://172.16.100.100:3128
 
 # Windows PowerShell
 $env:SERVER_PORT = "8081"
 $env:PROXY_ENABLED = "true"
-$env:HTTP_PROXY = "http://172.16.204.72:3128"
-$env:HTTPS_PROXY = "http://172.16.204.72:3128"
+$env:HTTP_PROXY = "http://172.16.100.100:3128"
+$env:HTTPS_PROXY = "http://172.16.100.100:3128"
 ```
 
 ## 部署时配置
@@ -129,8 +128,8 @@ cd d:\workspace\wowowow\backend
    ```json
    {
      "server_port": "8081",
-     "http_proxy": "http://172.16.204.72:3128",
-     "https_proxy": "http://172.16.204.72:3128"
+     "http_proxy": "http://172.16.100.100:3128",
+     "https_proxy": "http://172.16.100.100:3128"
    }
    ```
 
@@ -148,7 +147,7 @@ cd d:\workspace\wowowow\backend
    预期日志输出：
    ```
    从配置文件加载配置成功
-   配置加载成功: 端口=8081, HTTP代理=http://172.16.204.72:3128, HTTPS代理=http://172.16.204.72:3128
+   配置加载成功: 端口=8081, HTTP代理=http://172.16.100.100:3128, HTTPS代理=http://172.16.100.100:3128
    ```
 
 ## 配置示例
@@ -168,10 +167,9 @@ cd d:\workspace\wowowow\backend
 {
   "server_port": "8081",
   "proxy_enabled": true,
-  "http_proxy": "http://172.16.204.72:3128",
-  "https_proxy": "http://172.16.204.72:3128"
+  "http_proxy": "http://172.16.100.100:3128",
+  "https_proxy": "http://172.16.100.100:3128"
 }
-```
 
 ### 示例3：代理需要认证
 
@@ -179,10 +177,9 @@ cd d:\workspace\wowowow\backend
 {
   "server_port": "8081",
   "proxy_enabled": true,
-  "http_proxy": "http://admin:password123@172.16.204.72:3128",
-  "https_proxy": "http://admin:password123@172.16.204.72:3128"
+  "http_proxy": "http://admin:password123@172.16.100.100:3128",
+  "https_proxy": "http://admin:password123@172.16.100.100:3128"
 }
-```
 
 ### 示例4：不同端口
 
@@ -190,10 +187,9 @@ cd d:\workspace\wowowow\backend
 {
   "server_port": "9090",
   "proxy_enabled": true,
-  "http_proxy": "http://172.16.204.72:3128",
-  "https_proxy": "http://172.16.204.72:3128"
+  "http_proxy": "http://172.16.100.100:3128",
+  "https_proxy": "http://172.16.100.100:3128"
 }
-```
 
 ## 故障排查
 
@@ -225,7 +221,7 @@ cd d:\workspace\wowowow\backend
 3. 确认代理是否需要认证
 4. 在服务器上测试代理：
    ```bash
-   curl -x http://172.16.204.72:3128 https://api.deepseek.com
+   curl -x http://172.16.100.100:3128 https://api.deepseek.com
    ```
 
 ## 注意事项
